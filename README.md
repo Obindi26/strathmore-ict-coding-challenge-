@@ -1,1 +1,1 @@
-# strathmore-ict-coding-challenge-
+# strathmore-ict-coding-challenge
